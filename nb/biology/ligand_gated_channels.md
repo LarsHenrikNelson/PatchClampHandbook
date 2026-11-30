@@ -16,7 +16,7 @@ NMDA receptors are an excitatory glutamatergic and glycinergic receptor. NMDARs 
 ```
 
 ## GABA A receptors
-GABA A recepotrs are an inhibitory gabaergic receptor. The are permeable to Cl- and somewhat permeable to HCO3-. They are also permeable to Br- but in normal physiological function there is not much Br-. 
+GABA A receptors are an inhibitory gabaergic receptor. The are permeable to Cl- and somewhat permeable to HCO3-. They are also permeable to Br- but in normal physiological function there is not much Br-. 
 ```{image} ../../data/gene_figures/gabar.png
 :alt: GABA A receptor subunit gene expression
 :align: center
