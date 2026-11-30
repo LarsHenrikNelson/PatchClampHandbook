@@ -9,9 +9,23 @@ AMPA receptors are the primary excitatory glutamatergic receptor in the CNS. AMP
 ```
 
 ## NMDA receptors
-NMDA receptors are an excitatory glutamatergic and glycinergic receptor. NMDARs cannot open unless Mg++ is removed from the pore which typically occurs at high voltages (10+ mV). NMDARs are primarily permeable to Ca++. 
+NMDA receptors are an excitatory glutamatergic and glycinergic receptor. NMDARs cannot open unless Mg++ is removed from the cytoplasmic side of the pore which typically occurs at high voltages (10+ mV). NMDARs are primarily permeable to Ca++. 
 ```{image} ../../data/gene_figures/grin.png
 :alt: NMDAR receptor subunit gene expression
+:align: center
+```
+
+## GABA A receptors
+GABA A recepotrs are an inhibitory gabaergic receptor. The are permeable to Cl- and somewhat permeable to HCO3-. They are also permeable to Br- but in normal physiological function there is not much Br-. 
+```{image} ../../data/gene_figures/gabar.png
+:alt: GABA A receptor subunit gene expression
+:align: center
+```
+
+## Kainate receptors
+Kainate receptors are glutamatergic that are permeable to Na+ and K+.
+```{image} ../../data/gene_figures/grik.png
+:alt: GABA A receptor subunit gene expression
 :align: center
 ```
 
