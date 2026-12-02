@@ -39,3 +39,10 @@ Nicotinic acetycholine receptors (nAChRs) are pentameric proteins composed of $\
 :alt: Beta nAChR subunit expression
 :align: center
 ```
+
+## Serotonin Htr3 receptors
+Htr3 receptors are Na+ and K+ permeable channels.
+```{image} ../../data/gene_figures/htr3.png
+:alt: Htr3 expression
+:align: center
+```

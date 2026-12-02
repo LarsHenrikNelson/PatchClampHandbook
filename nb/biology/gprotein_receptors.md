@@ -15,3 +15,22 @@ There are five muscarinic acetylcholine receptors (mAChRs). $M_1$, $M_3$, and $M
 :alt: Muscarinic receptor gene expression
 :align: center
 ```
+
+## Serotonin receptors
+There are several serontonin receptor families that are G-protein coupled.
+
+### Htr1
+```{image} ../../data/gene_figures/htr1.png
+:alt: Htr1 receptor gene expression
+:align: center
+```
+### Htr2
+```{image} ../../data/gene_figures/htr2.png
+:alt: Htr2 receptor gene expression
+:align: center
+```
+### Htr4-7
+```{image} ../../data/gene_figures/htr_other.png
+:alt: Htr4 through Htr7 receptor gene expression
+:align: center
+```
