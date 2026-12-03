@@ -2,7 +2,10 @@
 # Ion channels
 This chapter will cover some of the major ion channels and how they effect neural function. Each section is not a comprehensive coverage of the channels but act more as a starting point. I will not cover structure of the channels unless is pertains to how it related to the function of the cell. We cover ion channels because they are the primary way which charge or current can go across the membrane. The membrane is practically impermeable to ions thus the neurons need a way for charge to distribute itself across the membrane. Ion channels are also resonsible for setting the resistance of a neuron. Simplistically, the number of opened and closed channels sets the membrane resistance. The distribution of types of ion channels and their functional properites in turn sets the functional properties of the neuron.
 
-Ion channels can come in three different types; voltage-gated, ligand-gated and persistantly open channels. Voltage-gated channels open and close dependent on voltage. Ligand-gated channels need need a ligand to bind to open the channel. Factors such as cAMP or allosteric modulators, can change ion channel function. The ion channels expressed by a cell determine features such as spike shape, ability to burst, adaptation of spikes over long trains of spikes, pacemaking activity, and synaptic release [@beanActionPotentialMammalian2007]. While some channels are genetically related they may have divergent function. Ion channels were often classified by their function before genetic sequencing was around which is why some ion-channels are classified as a type of channel, like A-type or M-type potassium channels. Another general feature of ion channels is they can have an outward or inward preference for current passage which is called rectification. Many ion channels will not conduct currents in both directions with equal magnitude. For example, this means we have different channels that are primarily responsible K+ going into the cell and out of the cell [@nisenbaumPotassiumCurrentsResponsible1995]. It is important to understand that ion channel regulates neuronal function through expression levels **AND** location of ion channel in a cell. HCN channels are probably one the most ubiquitously expressed ion channels but has very different functional effects depending on the celltype due to location of the channel. Throughout this chapter I will use the [Allen Institute's Allen Brain Cell (ABC) Atlas](https://brain-map.org/bkp/explore/abc-atlas) to show how gene expression differs between a select number of neuronal subtypes in the mouse brain. Each channel type section will have a plot showing a heatmap of expression. I selected a set of notable cell types; pyramidal (hippocampus and cortical), cortical interneurons (SST, PV, and VIP), striatal neuron (MSN), spontaneously spiking neurons (Cholinergic (STR) and VTA Dopa), VTA interneuron (some spontaneously spike) and cerebellar neurons (Purkinje, Granule and molecular layer interneuron).
+Ion channels can come in three different types; voltage-gated, ligand-gated and persistantly open channels. Voltage-gated channels open and close dependent on voltage. Ligand-gated channels need need a ligand to bind to open the channel. The ion channels expressed by a cell determine features such as spike shape, ability to burst, adaptation of spikes over long trains of spikes, pacemaking activity, and synaptic release [@beanActionPotentialMammalian2007]. Ion channel function can also be regulated by cAMP levels, phosphorylation and direct interaction with G$\beta \gamma$. 
+
+While some channels are genetically related they may have divergent function. Ion channels were often classified by their function before genetic sequencing was around which is why some ion-channels are classified as a type of channel, like A-type or M-type potassium channels. Another general feature of ion channels is they can have an outward or inward preference for current passage which is called rectification. Many ion channels will not conduct currents in both directions with equal magnitude. For example, this means we have different channels that are primarily responsible K+ going into the cell and out of the cell [@nisenbaumPotassiumCurrentsResponsible1995]. It is important to understand that ion channel regulates neuronal function through expression levels **AND** location of ion channel in a cell. HCN channels are probably one the most ubiquitously expressed ion channels but has very different functional effects depending on the celltype due to location of the channel.
+Throughout this chapter I will use the [Allen Institute's Allen Brain Cell (ABC) Atlas](https://brain-map.org/bkp/explore/abc-atlas) to show how gene expression differs between a select number of neuronal subtypes in the mouse brain. Remember that this is not protein expression which may not reflect RNA expression. Each channel type section will have a plot showing a heatmap of expression. I selected a set of notable cell types; pyramidal (hippocampus and cortical), cortical interneurons (SST, PV, and VIP), striatal neuron (MSN), spontaneously spiking neurons (Cholinergic (STR) and VTA Dopa), VTA interneuron (some spontaneously spike) and cerebellar neurons (Purkinje, Granule and molecular layer interneuron).
 
 ## Sodium channels
 ### Voltage-gated sodium channels
@@ -16,7 +19,7 @@ Voltage-gated sodium channels are generally needed for a cell to generate an act
 NALCN is a persistantly open sodium channel.
 
 ## Potassium channels
-Potassium channels are the most diverse set of ion channels in the brain. They regulate the resting membrane potential, action potential threshold, and the afterhyperpolarization depending on the cell type. Potassium channels are general classified by their function rather than their genomic relatedness. This is because early research discovered the phenomenon before they discovered the underlying channels.
+Potassium channels are the most diverse set of ion channels in the brain. They regulate the resting membrane potential, action potential threshold, and the afterhyperpolarization depending on the cell type. Potassium channels are general classified by their function rather than their genomic relatedness. This is because early research discovered the phenomenon before they discovered the underlying channels. Below is far from a comprehensive review of the function of potassium channels in neuronal function. If you want see the full how complex the grouping is just check out the [voltage-gated potassium channel](https://en.wikipedia.org/wiki/Voltage-gated_potassium_channel) Wikipedia page. 
 
 ### Inwardly rectifying (Kir)
 Inwardly rectifying potassium channels, also called Kir channels, conduct current *into* a cell when the cell is at more hyperpolarized voltages and conduct very little outward current. Kir channels are endogenously blocked at depolarized potentials by Mg++ and spermine [@hibinoInwardlyRectifyingPotassium2010]. As the cell membrane becames more negative Mg++ and spermine are pulled into the pore, similar to how Mg++ is pushed away from the outside of the membrane from NMDA receptors (this is related to a concept called surface charge). Interestingly, as these channels are blocked the membrane resistance will increase. Celltypes, like MSNs in the striatum, that have a very hyperpolarized resting  potential of around -80 to -90 mV express very high levels of Kir. The Kir channels are Kcnj1, Kcnj2, Kcnj4, Kcnj8, Kcnj10, Kcnj11, Kcnj12, Kcnj13, Kcnj14, Kcnj15, and Kcnj16.
@@ -26,7 +29,7 @@ Inwardly rectifying potassium channels, also called Kir channels, conduct curren
 ```
 
 ### GIRK channels
-GIRK channels are G protein-coupled inwardly rectifying potassium channels. GIRK channels are opened when the &#946;&#947; G protien subunits interacts with the GIRK channel. GIRK channels are thought to be one of the primary ways that DREADDs change the excitability of the cell. The GIRK channels are Kcnj3, Kcnj6, Kcnj9 and Kcnj5.
+GIRK channels are G protein-coupled inwardly rectifying potassium channels. GIRK channels are opened when the &#946;&#947; G protein subunits interact with the GIRK channel. GIRK channels are thought to be one of the primary ways that DREADDs change the excitability of the cell. The GIRK channels are Kcnj3, Kcnj6, Kcnj9 and Kcnj5.
 ```{image} ../../data/gene_figures/girk.png
 :alt: GIRK channel gene expression
 :align: center
@@ -53,16 +56,35 @@ Kv3 channels are delayed rectifying potassium channels. They require a fairly hi
 ```
 
 ### Low-threshold potassium channels (M current/Kv7)
-Low-threshold potassium channels channels produce an outward current, are open at near resting membrane potential and lack inactivation (open or closed)  [@greeneModulationKv7Channels2017]. Kv7 channel function is strongly suppressed Gq signaling. Currents throught these channels have been termed M-current since they were discovered when the muscarinic acetylcholine receptor (MAchR 1 and 3) channel is activated altered the potassium current. There are a variety of Gq coupled receptors that also supress the channel. The Kv7 channels are very important for setting the membrane potential at the axon intial segment, medium AHP and theta resonance[@greeneModulationKv7Channels2017].  The low-threshold potassium channels are Kcnq1 (Kv7.1), Kcnq2 (Kv7.2), Kcnq3 (Kv7.3), Kcnq4 (Kv7.4), and Kcnq5 (Kv7.5). Kcnq1 is not expressed much in the CNS. You can blocker Kv7 channels with XE991.
+Low-threshold potassium channels channels produce an outward current, are open at near resting membrane potential and lack inactivation (open or closed)  [@greeneModulationKv7Channels2017]. Kv7 channel function is strongly suppressed Gq signaling. Currents through these channels have been termed M-current since they were discovered when the muscarinic acetylcholine receptor (MAchR 1 and 3) channel is activated altered the potassium current. There are a variety of Gq coupled receptors that also supress the channel. The Kv7 channels are very important for setting the membrane potential at the axon intial segment, medium AHP and theta resonance[@greeneModulationKv7Channels2017].  The low-threshold potassium channels are Kcnq1 (Kv7.1), Kcnq2 (Kv7.2), Kcnq3 (Kv7.3), Kcnq4 (Kv7.4), and Kcnq5 (Kv7.5). Kcnq1 is not expressed much in the CNS. You can blocker Kv7 channels with XE991.
 ```{image} ../../data/gene_figures/low_current_k.png
 :alt: Low-threshold potassium channel gene expression
 :align: center
 ```
 
 ### A current potassium channels
-A current potassium channels activate at subthreshold voltages and rapidly inactivate[@caiMultipleModesAType]. They typically activate during the AHP thus regulate the interspike interval.
+A current potassium channels activate at subthreshold voltages and rapidly inactivate [@caiMultipleModesAType]. They typically activate during the AHP thus regulate the interspike interval.
 ```{image} ../../data/gene_figures/atype_k.png
 :alt: A current potassium channel gene expression
+:align: center
+```
+
+### Kv1
+Kv1 are low threshold activated with a slow inactivation time (delayed rectifier) potassium channels.
+```{image} ../../data/gene_figures/delayed_rectifier_a.png
+:alt: Delayed rectifier A channel gene expression
+:align: center
+```
+
+### Kv2
+Kv2 are delayed rectifier potassium channels.
+```{image} ../../data/gene_figures/delayed_rectifier_b.png
+:alt: Kv2 channel gene expression
+:align: center
+```
+There are also many subunits that heteroteteramize with the main Kv2 subunits but cannot form conductive channels on their own. These include Kv5 (Kcnf1), Kv6 (Kcng1-4), Kv8 (Kcnv1-2), and Kv9 (Kcns1-3).
+```{image} ../../data/gene_figures/kv2_modifiers.png
+:alt: Kv2-related channel gene expression
 :align: center
 ```
 
@@ -71,7 +93,7 @@ A current potassium channels activate at subthreshold voltages and rapidly inact
 Voltage-gated calcium channels are generally grouped into high and low voltage-activated types (HVA and LVA respectively) [@simmsNeuronalVoltageGatedCalcium2014]. High voltage-activated channels need large membrane depolarizations to open and low voltage-activated channels only need to small membrane depolarizations to open and can open near the resting membrane potential. Calcium channels can be further subdivided into several subtypes; T-type, P/Q-type, N-type, L-type (Cav1) and R-type. All calcium channels have a Cav&#945;1 subunit and only high-voltage channels have ancillary subunits Cav&#945;2&#948; and Cav&#946;. Cav&#946; regulates the voltage-dependent inactivation HVA channels. All calcium channels show voltage-dependent inactivation and some channels also show calcium-dependent inactivation. The P/Q-type channels show calcium-dependent facilitation. Voltage-gated calcium channels typically open during the falling phase of the action potential [@beanActionPotentialMammalian2007], and involved in synaptic transmission (particularly P/Q-, and N-type).
 
 #### L-type (Cav1)
-L-type channels have slow voltage-depedent gating properties (long-lasting currents) and are part of the HVA family. L-type channels are important for activation of CREB and regulation o gene expression. L-type channhels are sensitive to 1,4-dihidropyridine (DHP). L-type calcium channels are Cacna1s (Cav1.1), Cacna1c (Cav1.2), Cacna1d (Cav1.3), Cacna1f (Cav1.4). 
+L-type channels have slow voltage-depedent gating properties (long-lasting currents) and are part of the HVA family. L-type channels are important for activation of CREB and regulation of gene expression. L-type channhels are sensitive to 1,4-dihidropyridine (DHP). L-type calcium channels are Cacna1s (Cav1.1), Cacna1c (Cav1.2), Cacna1d (Cav1.3), Cacna1f (Cav1.4). 
 ```{image} ../../data/gene_figures/ltype_ca.png
 :alt: L-type calcium channel gene expression
 :align: center
@@ -92,7 +114,7 @@ N-type channels are involved in fast synaptic transmission and expressed in the 
 ```
 
 #### R-type (Cav2.3)
-N-type channels are involved in fast synaptic transmission and expressed in the presynapse to facilitate vesicle release. The N-type calcium channels is encoded by the Cacna1e gene.
+N-type channels are involved in fast synaptic transmission and expressed in the presynapse to facilitate vesicle release. The R-type calcium channels is encoded by the Cacna1e gene.
 ```{image} ../../data/gene_figures/rtype_ca.png
 :alt: R-type calcium channel gene expression
 :align: center
