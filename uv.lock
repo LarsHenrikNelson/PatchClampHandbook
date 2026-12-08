@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.14'",
@@ -583,7 +583,7 @@ wheels = [
 
 [[package]]
 name = "jupyter-book"
-version = "2.1.0"
+version = "2.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ipykernel" },
@@ -592,9 +592,9 @@ dependencies = [
     { name = "nodeenv" },
     { name = "platformdirs" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9d/ef/618a3080c9c2f76f6d17212b7954db448d7f92da6459450a6acce1e0d596/jupyter_book-2.1.0.tar.gz", hash = "sha256:f42b6f264e6e270b07362f4430ef671edccbb1be36cd0872afd231c642a4ba7e", size = 14440795, upload-time = "2025-12-05T13:16:57.496Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0d/dc/298a5b8223afa29b5a49436d721064bf6d4821a3ee8056dfb242aa356fa9/jupyter_book-2.2.0.tar.gz", hash = "sha256:a6f847f3a6d0054cadf41dd45eae40ea18c30a6c66b7f502f0c1b28bdb6a6aae", size = 3424207, upload-time = "2026-11-25T15:18:42.971Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/69/0a/066cacdbe5fa68a39df245cd91db2a77e7485cb4c94d8c48cc3e8ed02e45/jupyter_book-2.1.0-py3-none-any.whl", hash = "sha256:cdf54323e0b5c0e1d9a6972742ac2dbfea9f7617e20f58113dc25cc85b7ac4d9", size = 2599900, upload-time = "2025-12-05T13:16:54.292Z" },
+    { url = "https://files.pythonhosted.org/packages/89/ef/3873f560aeb18831d47319748db117c8717308ddbd131d9880c2c715f284/jupyter_book-2.2.0-py3-none-any.whl", hash = "sha256:93841bb53ca033abb86d8cf1989eff8f00cc3c8aac2c6be2cbc3e1e3b5d527f5", size = 2824312, upload-time = "2026-11-25T15:18:38.785Z" },
 ]
 
 [[package]]
@@ -1258,7 +1258,7 @@ dependencies = [
 requires-dist = [
     { name = "bokeh", specifier = ">=3.8.1" },
     { name = "dotenv", specifier = ">=0.9.9" },
-    { name = "jupyter-book", specifier = ">=2.1.0" },
+    { name = "jupyter-book", specifier = ">=2.2.0" },
     { name = "lithos", specifier = ">=0.1.10" },
     { name = "matplotlib", specifier = ">=3.10.8" },
     { name = "numpy", specifier = ">=2.4.0" },
