@@ -1,6 +1,13 @@
 (gprotein)=
 # G-protein receptors
-G-protein receptors (GPCRs) are ligand gated receptors that transmit signals from the outside via the cAMP pathway or the phosphatidylinositol pathway. GPCRs are one the most common drug targets. GPCRs signaling can increase or decrease excitability of neurons or change release probability or neurotransmitters. It is important to understand that GPCRs do not directly change excitability or membrane resistance but often does through coupling to several ion channels. Chemogenetics is the use of GPCRs to modify the function, often excitability, of neurons. G-protein receptors that can bind many different molecules such as catecholamines (serotonin, dopamine), glutamate, GABA, neuropeptides (opioids), purines, fatty acids (anandamide), etc.
+G-protein receptors (GPCRs) are ligand gated receptors that transmit signals from the outside via the cAMP pathway or the phosphatidylinositol pathway. GPCRs are one the most common drug targets. GPCRs signaling can increase or decrease excitability of neurons or change release probability or neurotransmitters. It is important to understand that GPCRs do not directly change excitability or membrane resistance but often does through coupling to several ion channels. Chemogenetics is the use of GPCRs to modify the function, often excitability, of neurons. G-protein receptors that can bind many different molecules such as catecholamines (serotonin, dopamine), glutamate, GABA, neuropeptides (opioids), purines, fatty acids (anandamide), etc. Just like ion channels, location of the receptor is as important for its function as its level of expression.
+
+## Metabotropic glumate receptor
+Metabotropic glumate receptors fall into three groups. Group I consists of the Gq coupled receptors mGluR1 (Grm1) and mGluR5 (Grm5). Group II consists of Gi/o coupled receptors mGluR2 (Grm2) and mGluR3 (Grm3). Group III consists of Gi/o coupled receptors mGluR4 (Grm4), mGluR6 (Grm6), mGluR7 (Grm7) and mGluR8 (Grm8).  Metabotropic glumate receptors need to form dimers to function and usually do so within their group. They are located pre- and postsynaptically as well as on non-neuronal cells like astrocytes.
+```{image} ../../data/gene_figures/grm.png
+:alt: Metabotropic glumate receptor gene expression
+:align: center
+```
 
 ## GABA B receptors
 GABA B receptors are gabaergic and coupled to Gi/Go G-proteins. GABA B receptors inhibit cell firing by activating GIRK channels.
