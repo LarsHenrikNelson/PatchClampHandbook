@@ -8,5 +8,11 @@ One of the core assumptions of many patch-clamp electrophysiology experiments ma
 ### Cell body-centric experiments
 Many patch-clamp electrophysiology utilize the cell body as a point of reference. We inject current into the cell body to generate action potentials. We recorded PSCs from the cell body. Action potentials in the cell body are the end result of the summation of dendritic currents not somatically generated currents. Action potentials in the cell body can be influenced by dendritic properites such as in neo-cortical pyramidal cells. While we record PSCs in the soma, there are likely many synapses that don't influence soma membrane voltage but instead influence other synaptic currents on the dendritic arbor. We only record a subset of all PSCs in a cell which could biase our experiments.
 
+### Age of subjects
+One very important things to consider when reading other studies is the age. Many classic physiology papers examining fundamental features of neurons (mAHP, spike mechanics) were done using very young (P16-21) rodents. There are a lot of changes in physiology up until about 6 weeks of age in rodents. However, neurons continuously change over when comparing your data to others keep age in mind.
+
+### Species of subjects
+The species that the experiments where done in matters a lot. Humans have vastly more diversity of physiology of neurons compared to mice. Several key studies I go back are in cats and owls. The question is do these replicate across species. The general is yes most everything that is studied is generalizable across species unless that cell type is specific to a species. While humans have a very diverse set of neurons they still have fundamental features shared across species. It is just that some of those cells may respond differently to drugs or neuromodulators or have different connectivity compared to the commonly used C57 mouse. Lastly, the relative timing of developmental physiological changes will also differ between species.
+
 ## Outro
 None of these assumptions mean we should not do the experiments that we do or throw out the data we have. We just need to be aware of the limitations that patch-clamp electrophysiology has so we can make better inferences from that data. The better we understand the biology and limitations of our techniques the better we can make causal inferences from our data.
