@@ -2,7 +2,7 @@
 Ligand gated channels are the primary way neurons signal to each other. The most common neurotransmitters are GABA and glutamate. The are some other neurotransmitters that have ion channels such as acetylcholinea and glycine.
 
 ## AMPA receptors
-AMPA receptors are the primary excitatory glutamatergic receptor in the CNS. AMPA receptors are heterotrimeric that can be composed of four different subunits; Gria1, Gria2, Gria3 and Gria4. You may also see AMPA subunits refered to as GluA or GluR. AMPARs are primarily permeable to Na+. AMPARs lacking Gria2 are permeable to Ca++ and K+. Subunits composition can change over development. Additionally, early in development many postsynaptic sites lack AMPARs. These are called silent synapses. AMPAR subunit composition differs across celltypes with PV interneurons having a particularly high number of receptors lacking the Gria2 (GluR2 or GluA2)
+AMPA receptors are the primary excitatory glutamatergic receptor in the CNS. AMPA receptors are tetrameric and can be heterotetrameric that can be composed of four different subunits; Gria1, Gria2, Gria3 and Gria4. You may also see AMPA subunits refered to as GluA or GluR. AMPARs are primarily permeable to Na+. AMPARs lacking Gria2 are permeable to Ca++ and K+. Subunits composition can change over development. Additionally, early in development many postsynaptic sites lack AMPARs. These are called silent synapses. AMPAR subunit composition differs across celltypes with PV interneurons having a particularly high number of receptors lacking the Gria2 (GluR2 or GluA2)
 ```{image} ../../data/gene_figures/gria.png
 :alt: AMPAR receptor subunit gene expression
 :align: center
@@ -25,7 +25,7 @@ GABA A receptors are an inhibitory gabaergic receptor. The are permeable to Cl- 
 ## Kainate receptors
 Kainate receptors are glutamatergic that are permeable to Na+ and K+.
 ```{image} ../../data/gene_figures/grik.png
-:alt: GABA A receptor subunit gene expression
+:alt: Kainate receptor subunit gene expression
 :align: center
 ```
 
